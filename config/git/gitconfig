@@ -1,0 +1,9 @@
+[init]
+    defaultBranch = main
+
+[user]
+    name = NZYK
+    email = 148786726+NZYK@users.noreply.github.com
+
+[include]
+    path = ~/dotfiles-mac/config/git/gitconfig.local

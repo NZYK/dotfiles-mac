@@ -1,0 +1,3 @@
+[bootstrap.packages]
+"brew-cask:google-chrome" = "latest"
+"brew-cask:chatgpt" = "latest"

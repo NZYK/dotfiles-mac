@@ -1,0 +1,13 @@
+[bootstrap.macos]
+command_line_tools = true
+
+[bootstrap.packages]
+"brew:git" = "latest"
+"brew:curl" = "latest"
+"brew-cask:visual-studio-code" = "latest"
+
+[dotfiles]
+"~/.gitconfig" = { source = "config/git/gitconfig", mode = "symlink" }
+"~/.zshenv" = { source = "config/zsh/zshenv", mode = "symlink" }
+"~/.zprofile" = { source = "config/zsh/zprofile", mode = "symlink" }
+"~/.zshrc" = { source = "config/zsh/zshrc", mode = "symlink" }
