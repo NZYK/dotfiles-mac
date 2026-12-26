@@ -1,6 +1,16 @@
 [bootstrap.macos]
 command_line_tools = true
 
+[bootstrap.settings.macos.dock]
+autohide = true
+
+[bootstrap.settings.macos.keyboard]
+initial_key_repeat = 25
+key_repeat = 2
+
+[bootstrap.settings.macos.defaults."com.apple.inputmethod.Kotoeri"]
+JIMPrefLiveConversionKey = false
+
 [bootstrap.packages]
 "brew:git" = "latest"
 "brew:curl" = "latest"
