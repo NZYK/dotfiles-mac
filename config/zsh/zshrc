@@ -1,2 +1,4 @@
+PROMPT='%1~ %# '
+
 # mise との シェル統合
 eval "$("$HOME/.local/bin/mise" activate zsh)"
