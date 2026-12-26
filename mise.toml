@@ -5,6 +5,7 @@ command_line_tools = true
 "brew:git" = "latest"
 "brew:curl" = "latest"
 "brew-cask:visual-studio-code" = "latest"
+"brew-cask:docker-desktop" = "latest"
 
 [dotfiles]
 "~/.gitconfig" = { source = "config/git/gitconfig", mode = "symlink" }
