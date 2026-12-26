@@ -5,7 +5,7 @@ command_line_tools = true
 autohide = true
 
 [bootstrap.settings.macos.keyboard]
-initial_key_repeat = 25
+initial_key_repeat = 15
 key_repeat = 2
 
 [bootstrap.settings.macos.defaults."com.apple.inputmethod.Kotoeri"]
