@@ -22,3 +22,8 @@ JIMPrefLiveConversionKey = false
 "~/.zshenv" = { source = "config/zsh/zshenv", mode = "symlink" }
 "~/.zprofile" = { source = "config/zsh/zprofile", mode = "symlink" }
 "~/.zshrc" = { source = "config/zsh/zshrc", mode = "symlink" }
+
+"~/.codex/AGENTS.md" = { source = "config/ai-agent/instructions/AGENTS.md", mode = "symlink" }
+"~/.claude/CLAUDE.md" = { source = "config/ai-agent/instructions/AGENTS.md", mode = "symlink" }
+"~/.codex/skills" = { source = "config/ai-agent/skills", mode = "symlink-each", exclude = [".gitkeep"] }
+"~/.claude/skills" = { source = "config/ai-agent/skills", mode = "symlink-each", exclude = [".gitkeep"] }
